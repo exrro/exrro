@@ -1,3 +1,9 @@
+<div align="center">
+
+<img src="./banner.jpg" width="100%">
+
+</div>
+
 # 👋 Hi, I'm Ali
 
 <div align="center">
